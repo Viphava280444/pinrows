@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A security problem
+    url: https://github.com/Viphava280444/pinrows/security/advisories/new
+    about: Please report it here in private, not in a public issue.

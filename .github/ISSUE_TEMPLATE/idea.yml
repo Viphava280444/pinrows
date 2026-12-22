@@ -1,0 +1,11 @@
+name: An idea
+description: A new row, or something that could be better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What do you want to see or do?
+      description: Say what you need it for. That helps more than a finished design.
+    validations:
+      required: true

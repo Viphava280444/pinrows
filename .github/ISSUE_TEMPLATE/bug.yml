@@ -1,0 +1,24 @@
+name: Something is wrong
+description: A row, a page or a command does not do what it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what do you expect?
+      description: "Paste the text of the page or the error. Please take out private names and texts first: a page can show the names of your sessions."
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: "The output of: claude --version; pinrows --version; python3 --version; uname -sr"
+      placeholder: 2.1.354, 0.1.0, Python 3.9.6, Darwin 27.2.0
+    validations:
+      required: true
+  - type: textarea
+    id: rows
+    attributes:
+      label: Your rows.conf, if you have your own
+      render: text

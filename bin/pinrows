@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""Starts pinrows from the folder that you cloned. Nothing gets installed."""
+import os
+import sys
+
+if sys.version_info < (3, 9):
+    sys.exit('pinrows needs Python 3.9 or newer. This is Python %d.%d: %s' % (sys.version_info[0], sys.version_info[1], sys.executable))
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
+sys.dont_write_bytecode = True
+from pinrows.cli import main  # noqa: E402
+
+main(sys.argv[1:])
